@@ -16,8 +16,8 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:linear-gradient(var(--sky),var(--sea));min-height:100vh}
-.stage{max-width:480px;margin:0 auto;line-height:0}
+body{background:linear-gradient(var(--sky),var(--sea));min-height:100vh;overflow-x:hidden}
+.stage{margin:0 auto;line-height:0;width:min(100%,480px,calc(100vh * 1080 / 2230));width:min(100%,480px,calc(100dvh * 1080 / 2230))}
 svg{width:100%;height:auto;display:block;font-weight:normal;font-synthesis:none}
 .t{fill:var(--teal)}
 .k{fill:var(--ink)}
@@ -29,7 +29,7 @@ a:hover .val{fill:var(--teal)}
 </head>
 <body>
 <main class="stage">
-<svg viewBox="0 0 1080 2298.3" role="img" aria-label="Danh thiếp điện tử Nguyễn Thừa Đức Anh, Marketing Director, Livotec Co., Ltd.">
+<svg viewBox="0 0 1080 2230" role="img" aria-label="Danh thiếp điện tử Nguyễn Thừa Đức Anh, Marketing Director, Livotec Co., Ltd.">
 <defs>
 <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="538.7083" y1="1389.2635" x2="541.2128" y2="2225.812">
 <stop offset="0" stop-color="#00C8D8" stop-opacity="0"/>
